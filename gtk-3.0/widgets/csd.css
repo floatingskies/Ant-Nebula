@@ -24,7 +24,7 @@
     background-color: transparent;
     border-color: transparent;
     color: @header_fg_color;
-    font: bold;
+    font-weight: bold;
 }
 
 .titlebar .button:hover,
@@ -58,12 +58,13 @@
 }
 
 .titlebar .title {
-    font: Bold 10;
+    font-weight: bold;
+    font-size: 10px;
     color: @header_fg_color;
 }
 
 .titlebar .subtitle {
-    font: 9;
+    font-size: 9px;
     color: @header_fg_color;
 }
 

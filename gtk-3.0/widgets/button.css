@@ -12,7 +12,7 @@
     background-color: @base_color;
     background-image: none;
     color: @text_color;
-    font: bold;
+    font-weight: bold;
 
     -GtkWidget-focus-padding: 1;
     -GtkWidget-focus-line-width: 0;
@@ -59,7 +59,7 @@
     background-color: transparent;
     background-image: none;
     color: @fg_color;
-    font: bold;
+    font-weight: bold;
 }
 
 .button.flat:hover,

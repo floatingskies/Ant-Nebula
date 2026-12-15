@@ -17,9 +17,9 @@
 
 .colorsetter {
   &, &:hover, &:active, &:checked { 
-    &, &:backdrop { background-color: #{'@colorsetter_color'}; }
+    &, &:backdrop { background-color: #{'@theme_selected_bg_color'}; }
   }
-  color: #{'colorsetter_fg_color'};
+  color: #{'@theme_fg_color'};
 
   &:hover { filter: brightness(93%); }
   
